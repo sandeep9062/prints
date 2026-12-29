@@ -62,6 +62,11 @@ const HIDDEN_ROUTES = ["/auth"];
 
 const GRAIN = `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")`;
 
+// Hardcoded contact details (single source used directly in the footer)
+const FOOTER_PHONE = "+91 9729907448";
+const FOOTER_EMAIL = "inkofmemories@gmail.com";
+const FOOTER_ADDRESS = "HSIIDC Barwala, Panchkula, HR";
+
 // --- Shared styles ---
 
 // Focus ring is the brand colour; the offset matches the navy desk so the ring
@@ -131,9 +136,6 @@ const ContactRow = ({
 export const Footer = () => {
   const {
     websiteName,
-    email,
-    mainOffice,
-    contactNo1,
     facebook,
     instagram,
     twitter,
@@ -181,10 +183,6 @@ export const Footer = () => {
     twitter,
     linkedin,
   };
-
-  const mapsHref = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-    mainOffice ?? "",
-  )}`;
 
   return (
     <footer className="relative w-full overflow-hidden bg-footer">
@@ -322,27 +320,24 @@ export const Footer = () => {
           <div className="col-span-2 lg:col-span-3">
             <ColumnHeading>Contact us</ColumnHeading>
             <ul className="space-y-4">
-              {mainOffice && (
-                <ContactRow icon={MapPin} href={mapsHref} external>
-                  {mainOffice}
-                </ContactRow>
-              )}
-              {contactNo1 && (
-                <ContactRow
-                  icon={Phone}
-                  href={`tel:${String(contactNo1).replace(/\s+/g, "")}`}
-                >
-                  {contactNo1}
-                </ContactRow>
-              )}
-              {email && (
-                <ContactRow icon={Mail} href={`mailto:${email}`}>
-                  {/* `anywhere` instead of `break-all`: it still stops long
-                      addresses forcing a horizontal scrollbar on phones, but
-                      leaves short addresses on one line. */}
-                  <span className="[overflow-wrap:anywhere]">{email}</span>
-                </ContactRow>
-              )}
+              <ContactRow
+                icon={MapPin}
+                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                  FOOTER_ADDRESS,
+                )}`}
+                external
+              >
+                {FOOTER_ADDRESS}
+              </ContactRow>
+              <ContactRow
+                icon={Phone}
+                href={`tel:${FOOTER_PHONE.replace(/\s+/g, "")}`}
+              >
+                {FOOTER_PHONE}
+              </ContactRow>
+              <ContactRow icon={Mail} href={`mailto:${FOOTER_EMAIL}`}>
+                <span className="[overflow-wrap:anywhere]">{FOOTER_EMAIL}</span>
+              </ContactRow>
             </ul>
           </div>
         </div>
