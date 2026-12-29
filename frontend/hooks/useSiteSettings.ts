@@ -16,12 +16,11 @@ export function useSiteSettings() {
     // Convenience getters with fallbacks
     websiteName: settings?.websiteName || "Ink of Memories",
     websiteUrl: settings?.websiteUrl || "",
-    email: settings?.email || "info@inkofmemories.com",
+    email: settings?.email || "inkofmemories@gmail.com",
     mainOffice:
-      settings?.mainOffice ||
-      "123 Printing Street, Design District, Mumbai 400001",
+      settings?.mainOffice || "HSIIDC Barwala, Panchkula, HR",
     branchOffice: settings?.branchOffice || "",
-    contactNo1: settings?.contactNo1 || "+91 98765 43210",
+    contactNo1: settings?.contactNo1 || "+91 9729907448",
     contactNo2: settings?.contactNo2 || "",
     whatsAppNo: settings?.whatsAppNo || "+919034009062",
     logoUrl: settings?.logoUrl || "",

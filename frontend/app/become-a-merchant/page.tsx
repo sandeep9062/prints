@@ -383,7 +383,7 @@ export default function BecomeAMerchantPage() {
   };
 
   const openWhatsApp = () => {
-    const clean = (whatsAppNo || "919876543210").replace(/[^0-9]/g, "");
+    const clean = (whatsAppNo || "919729907448").replace(/[^0-9]/g, "");
     window.open(`https://wa.me/${clean}`, "_blank");
   };
 
@@ -703,7 +703,7 @@ return (
                       label="Phone Number"
                       name="phone"
                       type="tel"
-                      placeholder="+91 98765 43210"
+                      placeholder="+91 9729907448"
                       autoComplete="tel"
                       value={form.phone}
                       onChange={(e) => update("phone", e.target.value)}

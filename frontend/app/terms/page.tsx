@@ -56,7 +56,7 @@ const TermsAndConditions = () => {
       items: [
         "Keep your login credentials confidential — you are responsible for all activity carried out through your account.",
         "One account per person or business, unless we authorise otherwise in writing.",
-        "Notify us immediately at info@inkofmemories.com of any unauthorised use of your account.",
+        "Notify us immediately at inkofmemories@gmail.com of any unauthorised use of your account.",
         "We may verify your identity, contact details, or business documents (such as GSTIN or PAN) before enabling bulk or business orders.",
       ],
     },
@@ -171,7 +171,7 @@ const TermsAndConditions = () => {
       content:
         "These Terms are governed by and construed in accordance with the laws of India. Subject to applicable law, the courts at Chandigarh shall have exclusive jurisdiction over any dispute arising out of or in connection with the Platform or these Terms.",
       items: [
-        "Before pursuing legal action, both parties agree to attempt to resolve disputes amicably by writing to info@inkofmemories.com.",
+        "Before pursuing legal action, both parties agree to attempt to resolve disputes amicably by writing to inkofmemories@gmail.com.",
       ],
     },
     {
@@ -190,7 +190,7 @@ const TermsAndConditions = () => {
       content:
         "If you have questions, concerns, or complaints about your print order or these Terms, please reach out to our Grievance Officer. We aim to respond to every print-quality complaint within 7 working days of receiving the photographs you share:",
       items: [],
-      email: "info@inkofmemories.com",
+      email: "inkofmemories@gmail.com",
     },
   ];
 

@@ -8,7 +8,7 @@ export default function WhatsAppWidget() {
   const [isOpen, setIsOpen] = useState(false);
 
   const whatsappLink =
-    "https://wa.me/919876543210?text=Hello%20Ink%20of%20Memories%20Team%2C%20I%20would%20like%20a%20quotation%20for%20custom%20printing%20%28wedding%20cards%2C%20visiting%20cards%2C%20shagun%20envelopes%2C%20brochures%29.%20Please%20share%20paper%20and%20finishing%20options.";
+    "https://wa.me/919729907448?text=Hello%20Ink%20of%20Memories%20Team%2C%20I%20would%20like%20a%20quotation%20for%20custom%20printing%20%28wedding%20cards%2C%20visiting%20cards%2C%20shagun%20envelopes%2C%20brochures%29.%20Please%20share%20paper%20and%20finishing%20options.";
 
 
   return (

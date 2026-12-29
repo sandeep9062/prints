@@ -6,19 +6,9 @@ import "react-phone-number-input/style.css";
 import { toast } from "sonner";
 import { PhoneCall } from "lucide-react";
 
-// E.164: leading "+" + country code + subscriber number, e.g. "+919876543210"
+// E.164: leading "+" + country code + subscriber number, e.g. "+91 9729907448"
 const PHONE_RE = /^\+[1-9]\d{7,14}$/;
 
-/**
- * Google OAuth phone-capture modal.
- *
- * Phone numbers are mandatory and stored WITH the country code (E.164,
- * e.g. "+919876543210"), so a Google account cannot be created without one.
- * This modal appears when the backend answers /auth/google with code
- * "PHONE_REQUIRED" (new Google signup, or a legacy Google user with no phone
- * on file). `onSubmitPhone` re-runs /auth/google with the phone and logs the
- * user in — only after it succeeds is the user allowed to continue.
- */
 export default function PhoneCaptureModal({
   onSubmitPhone,
   onSave,
@@ -32,7 +22,7 @@ export default function PhoneCaptureModal({
   const handleSave = async () => {
     if (!PHONE_RE.test(phone)) {
       toast.error(
-        "Please enter a valid phone number with country code, e.g. +919876543210.",
+        "Please enter a valid phone number with country code, e.g. +91 9729907448.",
       );
       return;
     }
@@ -70,8 +60,8 @@ export default function PhoneCaptureModal({
             What&apos;s your WhatsApp number?
           </h2>
           <p className="mt-1.5 text-center text-sm text-muted-foreground">
-            A phone number is required to finish setting up your account. We
-            use it to connect you directly with buyers and agents.
+            A phone number is required to finish setting up your account. We use
+            it to connect you directly with buyers and agents.
           </p>
 
           <div className="mt-5">

@@ -62,18 +62,18 @@ export const SITE_CONFIG = {
   social: {
     facebook: "https://facebook.com/inkofmemories",
     instagram: "https://instagram.com/inkofmemories",
-    whatsapp: "+919876543210",
+    whatsapp: "+91 9729907448",
   },
   address: {
-    street: "Sector 20",
+    street: "HSIIDC Barwala",
     city: "Panchkula",
-    state: "Haryana",
+    state: "HR",
     pincode: "134116",
     country: "India",
   },
   contact: {
-    phone: "+919876543210",
-    email: "info@inkofmemories.com",
+    phone: "+91 9729907448",
+    email: "inkofmemories@gmail.com",
   },
   openHours: {
     weekdays: "Mon - Sat: 9:00 AM - 7:00 PM",

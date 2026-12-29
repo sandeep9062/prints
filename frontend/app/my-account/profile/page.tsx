@@ -290,7 +290,7 @@ export default function ProfilePage() {
                       setFormData({ ...formData, phone: e.target.value })
                     }
                     className="w-full text-foreground font-medium bg-transparent border-b-2 border-border focus:border-foreground outline-none pb-0.5"
-                    placeholder="+91 9876543210"
+                    placeholder="+91 9729907448"
                   />
                 ) : (
                   <p className="text-foreground font-medium truncate">

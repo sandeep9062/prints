@@ -107,7 +107,7 @@ function PrintCard({ card, showDescription = false }: PrintCardProps) {
 
           <div className="flex items-center gap-1.5">
             <a
-              href={`https://wa.me/919876543210?text=${encodeURIComponent(
+              href={`https://wa.me/919729907448?text=${encodeURIComponent(
                 `Hi, I'd like a quote for "${title}".`,
               )}`}
               target="_blank"

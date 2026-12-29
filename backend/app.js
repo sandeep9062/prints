@@ -15,7 +15,7 @@ import enquiryRoutes from "./routes/enquiryRoute.js";
 import userRoutes from "./routes/userRoutes.js";
 import cartRoutes from "./routes/cartRoutes.js";
 import orderRoutes from "./routes/orderRoutes.js";
-import chatbotRouter from "./routes/chatbotRoutes.js";
+
 import blogRoutes from "./routes/blogRoutes.js";
 import customizationRoutes from "./routes/customizationRoutes.js";
 import newsletterRoutes from "./routes/newsletterRoutes.js";
@@ -60,7 +60,10 @@ app.use(
     // tests to fail with a 429. The limiter is exercised directly in
     // tests/security.test.js via a dedicated instance.
     skip: () => process.env.NODE_ENV === "test",
-    message: { success: false, message: "Too many requests. Please try again later." },
+    message: {
+      success: false,
+      message: "Too many requests. Please try again later.",
+    },
   }),
 );
 
@@ -126,7 +129,7 @@ app.use("/api/v1/site-settings", siteSettingsRoutes);
 app.use("/api/v1/auth", authRoutes);
 app.use("/api/v1/enquiry", enquiryRoutes);
 app.use("/api/v1/products", productRoutes);
-app.use("/api/v1/chatbot", chatbotRouter);
+
 app.use("/api/v1/blogs", blogRoutes);
 app.use("/api/v1/customize", customizationRoutes);
 app.use("/api/v1/newsletter", newsletterRoutes);

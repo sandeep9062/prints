@@ -34,18 +34,18 @@ const Contact = () => {
       title: "Visit Us",
       details: mainOffice
         ? mainOffice.split(",").map((s: string) => s.trim())
-        : ["123 Printing Street", "Design District, Mumbai 400001"],
+        : ["HSIIDC Barwala", "Panchkula, HR"],
     },
     {
       icon: Phone,
       title: "Call Us",
-      details: contactNo1 ? [contactNo1] : ["+91 98765 43210"],
+      details: contactNo1 ? [contactNo1] : ["+91 9729907448"],
       href: contactNo1 ? `tel:${contactNo1.replace(/\s/g, "")}` : undefined,
     },
     {
       icon: Mail,
       title: "Email Us",
-      details: email ? [email] : ["info@inkofmemories.com"],
+      details: email ? [email] : ["inkofmemories@gmail.com"],
       href: email ? `mailto:${email}` : undefined,
     },
     {
@@ -90,7 +90,7 @@ const Contact = () => {
   };
 
   const openWhatsApp = () => {
-    const clean = (whatsAppNo || "919876543210").replace(/[^0-9]/g, "");
+    const clean = (whatsAppNo || "919729907448").replace(/[^0-9]/g, "");
     window.open(`https://wa.me/${clean}`, "_blank");
   };
 
@@ -200,7 +200,7 @@ const Contact = () => {
                     label="Phone"
                     type="tel"
                     name="phone"
-                    placeholder="+91 98765 43210"
+                    placeholder="+91 9729907448"
                     value={formData.phone}
                     onChange={handleInputChange}
                   />

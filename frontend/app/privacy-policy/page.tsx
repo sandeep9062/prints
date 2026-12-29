@@ -79,7 +79,7 @@ const PrivacyPolicy = () => {
       content:
         "If you have any questions regarding this Privacy Policy, or want to request data changes or deletion of your uploaded artwork, please contact us:",
       items: [],
-      email: "info@inkofmemories.com",
+      email: "inkofmemories@gmail.com",
     },
   ];
 
