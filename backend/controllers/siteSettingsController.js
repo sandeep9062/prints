@@ -71,13 +71,12 @@ export const createSiteSettings = async (req, res) => {
     const payload = {
       ...provided,
       websiteName: provided.websiteName?.trim() || "Ink of Memories",
-      email: provided.email?.trim() || "info@inkofmemories.com",
+      email: provided.email?.trim() || "inkofmemories@gmail.com",
       mainOffice:
-        provided.mainOffice?.trim() ||
-        "123 Printing Street, Design District, Mumbai 400001",
+        provided.mainOffice?.trim() || "HSIIDC Barwala, Panchkula, HR",
       branchOffice: provided.branchOffice?.trim() || "Branch Office, City",
-      contactNo1: provided.contactNo1?.trim() || "",
-      whatsAppNo: provided.whatsAppNo?.trim() || "",
+      contactNo1: provided.contactNo1?.trim() || "+91 9729907448",
+      whatsAppNo: provided.whatsAppNo?.trim() || "+91 9729907448",
     };
 
     const settings = new SiteSettings(payload);
